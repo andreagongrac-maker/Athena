@@ -19,4 +19,4 @@ torch>=2.0.0
 pydantic>=2.0.0
 
 # MCP Server (Model Context Protocol)
-fastmcp>=2.0.0
+fastmcp>=3.4.4
